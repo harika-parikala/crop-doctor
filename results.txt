@@ -1,0 +1,24 @@
+Crop Doctor - Test results
+Model: crop_doctor_v2.keras (MobileNetV2, fine-tuned)
+Test set: 244 held-out PlantVillage tomato images, 10 classes
+Overall accuracy: 98%   
+
+                                        precision    recall   f1-score  support
+
+                      Bacterial_spot       0.97      0.97      0.97        32
+                        Early_blight       1.00      0.93      0.97        15
+                         Late_blight       1.00      1.00      1.00        29
+                           Leaf_Mold       1.00      1.00      1.00        15
+                  Septoria_leaf_spot       0.93      0.93      0.93        27
+Spider_mites_Two_spotted_spider_mite       1.00      0.96      0.98        26
+                         Target_Spot       0.95      1.00      0.98        21
+              YellowLeaf__Curl_Virus       1.00      1.00      1.00        49
+                        mosaic_virus       0.86      1.00      0.92         6
+                             healthy       1.00      1.00      1.00        24
+
+                            accuracy                           0.98       244
+                           macro avg       0.97      0.98      0.97       244
+                        weighted avg       0.98      0.98      0.98       244
+
+
+
